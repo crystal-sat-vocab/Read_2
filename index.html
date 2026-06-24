@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SAT Vocabulary Reading · Read 2</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <p class="eyebrow">SAT Vocabulary Reading · Read 2</p>
+      <h1>SAT 高频词短文 Read 2</h1>
+      <p class="subtitle">School Art Fair · 学校艺术展</p>
+      <div class="toolbar">
+        <button id="playPassage" class="primary">▶ 朗读全文</button>
+        <button id="pauseSpeech">⏸ 暂停</button>
+        <button id="resumeSpeech">▶ 继续</button>
+        <button id="stopSpeech">■ 停止</button>
+      </div>
+      <div class="voice-panel">
+        <label for="voiceSelect">选择英文人声：</label>
+        <select id="voiceSelect"></select>
+        <label for="rateRange">语速：</label>
+        <input id="rateRange" type="range" min="0.65" max="1.05" step="0.05" value="0.82" />
+        <span id="rateValue">0.82</span>
+      </div>
+      <p class="voice-note">提示：若浏览器有 Microsoft / Google / Samantha / Jenny / Aria 等自然英文声音，请优先选择。若你上传 <strong>read2.mp3</strong>，页面会自动优先播放 MP3。</p>
+      <audio id="realAudio" controls preload="metadata">
+        <source src="read2.mp3" type="audio/mpeg" />
+      </audio>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <span class="section-number">01</span>
+      <h2>Reading Passage 短文阅读</h2>
+      <p id="passage" class="passage">
+        At the school art fair, the student council president tried to <strong>allay</strong> parents’ concerns about the crowded hallway. She asked volunteers to remain <strong>affable</strong> and to <strong>adhere</strong> to the event plan. One teacher, known for her <strong>aesthetic</strong> sense, helped <strong>adorn</strong> the entrance with banners and lights, creating an <strong>aerial</strong> theme for the exhibit. Meanwhile, an <strong>advocate</strong> for the gardening club gave a short speech about <strong>agriculture</strong> and its value to the community. Although one <strong>aggrieved</strong> parent complained with noticeable <strong>acrimony</strong>, the organizers responded with <strong>alacrity</strong> and solved the issue quickly. By the end of the evening, even the most <strong>adamant</strong> critics admitted that the event had been a success.
+      </p>
+    </section>
+
+    <section class="card">
+      <span class="section-number">02</span>
+      <h2>中文理解 Translation</h2>
+      <p>
+        在学校艺术展上，学生会主席试图缓解家长们对拥挤走廊的担忧。她要求志愿者保持友善，并遵守活动计划。一位以审美能力著称的老师帮助用横幅和灯光装饰入口，为展览营造出一种空中主题。与此同时，一位园艺社的支持者发表了简短演讲，介绍农业及其对社区的价值。虽然一位感到委屈的家长带着明显的尖刻和怨气抱怨，组织者仍然迅速回应，并很快解决了问题。到晚上结束时，即使是最坚定的批评者也承认这次活动取得了成功。
+      </p>
+    </section>
+
+    <section class="card">
+      <span class="section-number">03</span>
+      <h2>Key Vocabulary 高频词讲解</h2>
+      <div class="vocab-grid" id="vocabGrid"></div>
+    </section>
+
+    <section class="card">
+      <span class="section-number">04</span>
+      <h2>Main Idea 主旨理解</h2>
+      <p class="question">What is the main idea of the passage?</p>
+      <div class="options">
+        <label><input type="radio" name="q1" value="A"> A. The art fair failed because parents disliked the hallway.</label>
+        <label><input type="radio" name="q1" value="B"> B. The organizers handled problems calmly and successfully managed the art fair.</label>
+        <label><input type="radio" name="q1" value="C"> C. The gardening club was more important than the art exhibit.</label>
+        <label><input type="radio" name="q1" value="D"> D. The critics refused to change their opinions.</label>
+      </div>
+      <button class="check" onclick="checkMainIdea()">检查答案</button>
+      <p id="q1Feedback" class="feedback"></p>
+    </section>
+
+    <section class="card">
+      <span class="section-number">05</span>
+      <h2>Vocabulary Practice 词汇练习</h2>
+      <ol class="practice">
+        <li>The teacher used flowers to ______ the classroom entrance.</li>
+        <li>The organizer responded with ______ and fixed the problem immediately.</li>
+        <li>The angry parent spoke with ______, making the complaint sound bitter.</li>
+        <li>Students must ______ to the school rules during the event.</li>
+        <li>The president tried to ______ the parents’ concerns.</li>
+      </ol>
+      <p class="word-bank">Word Bank: allay · adhere · adorn · acrimony · alacrity</p>
+      <button class="check" onclick="toggleAnswers()">显示 / 隐藏答案</button>
+      <div id="answers" class="answers hidden">
+        <p>1. adorn　2. alacrity　3. acrimony　4. adhere　5. allay</p>
+      </div>
+    </section>
+
+    <section class="card teacher-note">
+      <span class="section-number">06</span>
+      <h2>老师提醒 Teacher’s Note</h2>
+      <p>
+        这篇短文的核心不是“艺术展装饰”，而是“组织者如何面对问题、安抚情绪并成功完成活动”。做 SAT 词汇阅读时，要抓住事件发展：concerns → complaint → quick response → success。
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>SAT Vocabulary Reading · Read 2 · GitHub Pages Ready</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
